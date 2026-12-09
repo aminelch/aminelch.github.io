@@ -17,7 +17,7 @@ summaryLength = 0
   home = ["HTML", "RSS", "JSON"]
 [params.author]
 name = "Amine LOUHICHI"
-image = "avatar2.jpg"
+image = "avatar.jpg"
 headline = "DevOps & Platform Engineering 🐧 | Linux • CI/CD • Automatisation • Observabilité • Plateformes Auto-Hébergées"
 bio = "DevOps & Platform Engineering 🐧 | Linux • CI/CD • Automatisation • Observabilité • Plateformes Auto-Hébergées"
 links = [
