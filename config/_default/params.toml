@@ -19,8 +19,8 @@ fingerprintAlgorithm = "sha256"
 
 [header]
   layout = "hybrid" # valid options: basic, hamburger, custom
-  logoDark = "logo-day-mode.png"
-  logo = "logo-night-mode.png"
+  logoDark = "logo-night-mode.png"
+  logo = "logo-day-mode.png"
   showTitle = false
 
 [footer]
