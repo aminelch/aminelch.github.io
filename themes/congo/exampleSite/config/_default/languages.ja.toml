@@ -1,10 +1,10 @@
-languageCode = "ja"
-languageName = "日本語"
-languageDirection = "ltr"
+locale = "ja"
+label = "日本語"
+direction = "ltr"
 weight = 2
 
 title = "Congo"
-copyright = "&copy; 2023 Congo contributors"
+copyright = "&copy; 2024 Congo contributors"
 
 [params]
   dateFormat = "2006年1月2日"
@@ -12,7 +12,7 @@ copyright = "&copy; 2023 Congo contributors"
   mainSections = ["samples"]
   description = "Tailwind CSSをベースに開発された強力で軽量なHugo向けテーマ"
 
-[author]
+[params.author]
   name = "Congo"
   image = "img/author.jpg"
   headline = "ただならぬテーマ!"

@@ -1,5 +1,5 @@
-languageCode = "fr"
-languageName = "French"
+locale = "fr"
+label = "French"
 weight = 1
 
 title = "Le blog de Amine LOUHICHI"

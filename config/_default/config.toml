@@ -7,11 +7,11 @@ defaultContentLanguage = "fr"
 theme = "congo"
 enableGitInfo = true
 enableRobotsTXT = true
-paginate = 5
+pagerSize = 5
 summaryLength = 0
 
 [permalinks]
-  posts = "/p/:filename/"
+  posts = "/p/:contentbasename/"
 
 [outputs]
   home = ["HTML", "RSS", "JSON"]

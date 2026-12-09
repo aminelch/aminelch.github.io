@@ -1,10 +1,10 @@
-languageCode = "de-DE"
-languageName = "Deutsch (Deutschland)"
-languageDirection = "ltr"
+locale = "de-DE"
+label = "Deutsch (Deutschland)"
+direction = "ltr"
 weight = 4
 
 title = "Congo"
-copyright = "&copy; 2023 Congo contributors"
+copyright = "&copy; 2024 Congo contributors"
 
 [params]
   dateFormat = "2. January 2006"
@@ -12,7 +12,7 @@ copyright = "&copy; 2023 Congo contributors"
   mainSections = ["samples"]
   description = "Ein leistungsstarkes, leichtgewichtiges Theme für Hugo, das mit Tailwind CSS erstellt wurde."
 
-[author]
+[params.author]
   name = "Congo"
   image = "img/author.jpg"
   headline = "Nicht dein Durschnitts-Theme!"

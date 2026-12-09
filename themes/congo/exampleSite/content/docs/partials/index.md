@@ -10,18 +10,21 @@ tags: ["partials", "analytics", "privacy", "comments", "favicons", "icon", "docs
 
 ## Analytics
 
-Congo provides built-in support for Fathom Analytics and Google Analytics. Fathom is a paid alternative to Google Analytics that respects user privacy. If you're interested you can use this affiliate link to [receive $10 credit](https://usefathom.com/ref/RLAJSV) and try the service.
+Congo provides support for various analytics providers out of the box, as well as the ability to include custom code for any provider of your choice. If you don't currently have an analytics provider, check out Fathom Analytics.
 
 ### Fathom Analytics
 
-To enable Fathom Analytics support, simply provide your Fathom site code in the `config/_default/params.toml` file. If you also use the custom domain feature of Fathom and would like to serve their script from your domain, you can also additionally provide the `domain` configuration value. If you don't provide a `domain` value, the script will load directly from Fathom DNS.
+Fathom Analytics is a privacy-first service that is a great alternative to Google Analytics. It allows you to get all the visitor information you need, without spying on them. As a Congo user, you can use this affiliate link to [receive $10 credit](https://usefathom.com/ref/RLAJSV) and try the service.
+
+[![Fathom Analytics. Website analytics without compromise. Zero cookies, GDPR compliant, and privacy-first. Start a free trial.](fathom-analytics.jpg)](https://usefathom.com/ref/RLAJSV)
+
+To enable Fathom Analytics support, simply provide your Fathom site code in the `config/_default/params.toml` file. The script will load in your site directly from the Fathom Analytics CDN.
 
 ```toml
 # config/_default/params.toml
 
 [fathomAnalytics]
   site = "ABC12345"
-  domain = "llama.yoursite.com"
 ```
 
 ### Plausible Analytics
@@ -37,19 +40,30 @@ To enable Plausible analytics support, simply provide the domain of the website 
   script = "https://plausible.yoursite.com/js/script.js"
 ```
 
-### Google Analytics
+### Umami Analytics
 
-Google Analytics support is provided through the internal Hugo partial. Simply provide the `googleAnalytics` key in the `config/_default/config.toml` file and the script will be added automatically.
-
-Both version 3 (analytics.js) and version 4 (gtag.js) are supported, based on the configuration value provided:
+To enable support for Umami Analytics, insert the _tracking code token_ provided by Umami into the `site` parameter to monitor the site. You can also insert a `region` parameter to indicate the region of Umami Analytics servers that you want to connect to. The values can be `eu` or `us`.Refer to [getting started section at umami.is](https://umami.is/docs/) for more details. You can also provide a `script` parameter to use a custom script URL if you are self-hosting Umami or using a proxied script. It will override the default script URL and region parameter.
 
 ```toml
-# config/_default/config.toml
+# config/_default/params.toml
 
-# version 3
-googleAnalytics = "UA-PROPERTY_ID"
-# version 4
-googleAnalytics = "G-MEASUREMENT_ID"
+[umamiAnalytics]
+  site = "xxxxxxxx-xxxx-xxxx-xxxx-xxxxxxxxxxxx"
+  region = "eu"  # can be either "eu" or "us"
+  # or
+  script = "https://your-custom-domain.com/script.js"
+```
+
+### Google Analytics
+
+Google Analytics support is provided through the internal Hugo partial. Simply provide the `services.googleAnalytics` key in the `config/_default/hugo.toml` file and the script will be added automatically.
+
+```toml
+# config/_default/hugo.toml
+
+[services]
+  [services.googleAnalytics]
+    id = 'G-XXXXXXXXX'
 ```
 
 ### Custom analytics providers

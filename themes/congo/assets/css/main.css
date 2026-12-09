@@ -1,4 +1,4 @@
-/*! Congo v2.7.6 | MIT License | https://github.com/jpanther/congo */
+/*! Congo v2.14.0 | MIT License | https://github.com/jpanther/congo */
 
 @tailwind base;
 @tailwind components;
@@ -59,6 +59,12 @@ body:has(#menu-controller:checked) {
 }
 
 /* Table of Contents */
+.toc {
+  max-height: 100vh;
+  overflow-y: auto;
+  padding-bottom: 50px;
+}
+
 .toc ul,
 .toc li {
   @apply list-none px-0 leading-snug;
@@ -96,6 +102,22 @@ body:has(#menu-controller:checked) {
   @apply absolute -z-10 opacity-5;
 }
 
+/* Fix long KaTeX equations on mobile (see https://katex.org/docs/issues.html#css-customization) */
+.katex-display {
+  overflow: auto hidden;
+}
+
+/* Fix long tables breaking out of article on mobile */
+table {
+  @apply block overflow-auto md:table;
+}
+
+/* Fix long inline code sections breaking out of article on mobile */
+code {
+  word-wrap: break-word; /* All browsers since IE 5.5+ */
+  @apply break-words;
+}
+
 /* -- Chroma Highlight -- */
 /* Background */
 .chroma {
@@ -103,6 +125,9 @@ body:has(#menu-controller:checked) {
 }
 .chroma pre {
   @apply m-0 p-0;
+}
+.prose div.chroma {
+  @apply mb-6 mt-6;
 }
 /* LineTable */
 .chroma .lntable {
@@ -239,6 +264,7 @@ body:has(#menu-controller:checked) {
 .chroma .si,
 .chroma .sx,
 .chroma .s1,
+.chroma .gd,
 .chroma .gi,
 .chroma .go,
 .chroma .gp {

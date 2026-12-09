@@ -13,7 +13,7 @@ Congo 2.0には多くの変更点が含まれていますが、最新リリー�
 ## Step 1: Hugoのアップグレード
 
 {{< alert >}}
-Congo 2.0は**Hugo v0.87.0以上**が必要です。
+Congo 2.0は**Hugo v0.158.0以上**が必要です。
 {{< /alert >}}
 
 Congoは、Hugoの最新機能のいくつかを利用するように作られています。問題を避けるために、定期的にHugoのインストールを最新の状態に保つ必要があります。
@@ -85,10 +85,10 @@ Congo 2.0では新しいテーマ設定パラメーターが多数導入され�
 言語設定ファイルはこのような構造になっています:
 
 ```toml
-# config/_default/languagues.en.toml
+# config/_default/languages.en.toml
 
-languageCode = "en"
-languageName = "English"
+locale = "en"
+label = "English"
 displayName = "EN"
 htmlCode = "en"
 weight = 1
@@ -125,8 +125,10 @@ config.toml`ファイルには、Hugoの基本設定値のみが含まれるよ�
 defaultContentLanguage = "en"
 
 enableRobotsTXT = true
-paginate = 10
 summaryLength = 0
+
+[pagination]
+  pagerSize = 10
 
 [outputs]
   home = ["HTML", "RSS", "JSON"]
@@ -176,7 +178,7 @@ Congoでのダークモードの動作方法が変更され、より柔軟に設
 
 ファビコンを除くすべてのassetsが、Hugo Pipesにて最適化されるようになりました。テーマがあなたのファイルを見つけるためには、以前の `static/` から `assets/` ディレクトリに移動する必要があります。主に、著者画像とサイトロゴです:
 
-`static/me.jpg` **&rarr;** `assets/me.jpg`  
+`static/me.jpg` **&rarr;** `assets/me.jpg`
 `static/logo.jpg` **&rarr;** `assets/logo.jpg`
 
 著者画像やサイトロゴを提供した場合は、これらのアセットを `static/` から `assets/` に移動するだけです。同じディレクトリ構造を使用している場合、テーマはこれらのファイルがどこにあるかを自動的に認識します。新しいパスを指定したい場合は、 `logo` と `author.image` の設定値を適宜更新してください。
@@ -195,5 +197,4 @@ Congo 2.0では `figure` ショートコードの振る舞いが変わります�
 
 エラーに遭遇した場合は、設定が正しいことを確認し、[ドキュメント]({{<ref "docs" >}})を参照してください。テーマに同梱されている設定ファイルの例には、デフォルトのパラメーターがすべて含まれており、出発点として最適です。
 
-
-🙋‍♀️  それでもまだ助けが必要な場合は、[GitHub Discussions](https://github.com/jpanther/congo/discussions)で遠慮なく質問してください。
+🙋‍♀️ それでもまだ助けが必要な場合は、[GitHub Discussions](https://github.com/jpanther/congo/discussions)で遠慮なく質問してください。
