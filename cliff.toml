@@ -26,13 +26,13 @@ split_commits = false
 commit_parsers = [
   { message = "^📝 Update CHANGELOG\\.md", skip = true },
   { message = "^Merge pull request", skip = true },
-  { message = "^✨|^feat", group = "Features" },
-  { message = "^🐛|^fix", group = "Bug Fixes" },
-  { message = "^📝|^docs", group = "Documentation" },
-  { message = "^🎨|^style", group = "Styling" },
-  { message = "^👷|^ci", group = "CI/CD" },
-  { message = "^🔧|^chore|^Update module", group = "Maintenance" },
-  { message = ".*", group = "Other Changes" },
+  { message = "^✨|^feat", group = "✨ Features" },
+  { message = "^🐛|^fix", group = "🐛 Bug Fixes" },
+  { message = "^📝|^docs", group = "📝 Documentation" },
+  { message = "^🎨|^style", group = "🎨 Styling" },
+  { message = "^👷|^ci", group = "👷 CI/CD" },
+  { message = "^🔧|^chore|^Update module", group = "🔧 Maintenance" },
+  { message = ".*", group = "📦 Other Changes" },
 ]
 filter_commits = true
 tag_pattern = "v[0-9].*"
