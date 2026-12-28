@@ -17,6 +17,7 @@ All notable changes to this project will be documented in this file.
 - 🔧 Add cliff.toml to include full gitmoji history in CHANGELOG ([25f772d](https://github.com/aminelch/aminelch.github.io/commit/25f772d219af4876ddf11d34d23c002f68c65fd2))
 - 🔧 Add emoji icons to CHANGELOG section headers in cliff.toml ([a0fdafb](https://github.com/aminelch/aminelch.github.io/commit/a0fdafb06775840c120067ac209d8457952db50a))
 - 🔧 Add Renovate custom manager for Hugo version in CI ([114c204](https://github.com/aminelch/aminelch.github.io/commit/114c20417dccc48c8b14d1564f1cc9b53cb95017))
+- 🔧 Fix GitLab mirror repository URL to amine.io ([6e94f30](https://github.com/aminelch/aminelch.github.io/commit/6e94f30fbbb1ec7cc5b459c83497d4c7269e4eaf))
 
 ## [1.0.0] - 2026-12-28
 
