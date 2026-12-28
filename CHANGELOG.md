@@ -5,6 +5,12 @@ All notable changes to this project will be documented in this file. Things that
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/), and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 ## [Unreleased]
 
+### 👷 CI/CD
+
+- 👷 Add GitHub Actions workflow to create releases on tag push ([3a1f5be](https://github.com/aminelch/aminelch.github.io/commit/3a1f5beb76a7e1bca220a21e0ebe4152e04b7fd7))
+
+## [1.1.0] - 2026-12-28
+
 ### 🐛 Bug Fixes
 
 - 🐛 Use pull_request trigger instead of pull_request_target in PR ([4e94f17](https://github.com/aminelch/aminelch.github.io/commit/4e94f1703a36df30fbe60a2e155d62e252c7ebca))
