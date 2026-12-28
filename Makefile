@@ -23,7 +23,7 @@ help:
 	@printf "    $(CYAN)%-22s$(RESET) %s\n" "remove-hook" "Remove pre-commit hook"
 	@printf "\n"
 	@printf "  $(YELLOW)Misc:$(RESET)\n"
-	@printf "    $(CYAN)%-22s$(RESET) %s\n" "clean" "No operation (useful for cleanup or resetting)"
+	@printf "    $(CYAN)%-22s$(RESET) %s\n" "clean" "Remove generated Hugo files (public/, resources/_gen/)"
 	@printf "    $(CYAN)%-22s$(RESET) %s\n" "about" "Display information about the author"
 	@printf "    $(CYAN)%-22s$(RESET) %s\n" "help" "Display this help message"
 
@@ -76,7 +76,9 @@ remove-hook:
 
 .PHONY: clean
 clean:
-	@echo "Nothing to clean."
+	@echo "Cleaning generated Hugo files..."
+	@rm -rf public resources/_gen
+	@echo "Clean complete."
 
 .PHONY: about
 about:
