@@ -1,0 +1,35 @@
+article:
+  - changed-files:
+      - any-glob-to-any-file: 'content/posts/**'
+
+journal:
+  - changed-files:
+      - any-glob-to-any-file: 'content/journal/**'
+
+projet:
+  - changed-files:
+      - any-glob-to-any-file: 'content/projects/**'
+
+ci/cd:
+  - changed-files:
+      - any-glob-to-any-file: '.github/**'
+
+documentation:
+  - changed-files:
+      - any-glob-to-any-file:
+          - 'README.md'
+          - 'CONTRIBUTING.md'
+          - 'CODE_OF_CONDUCT.md'
+
+theme:
+  - changed-files:
+      - any-glob-to-any-file:
+          - 'themes/**'
+          - 'assets/**'
+          - 'config/**'
+
+dependencies:
+  - changed-files:
+      - any-glob-to-any-file:
+          - 'go.mod'
+          - 'go.sum'
