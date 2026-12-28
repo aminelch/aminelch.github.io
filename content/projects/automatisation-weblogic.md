@@ -23,10 +23,9 @@ Voici un aperçu rapide du cadre technique de cette réalisation avant d'en dét
 | **Middleware cible** | Oracle WebLogic Server |
 | **Sécurité & Réseau** | SSH (Tunneling), TLS, Isolation VLAN |
 
-
 ## Contexte du Projet
 
-Ce projet concerne l’automatisation des déploiements d’applications Java EE critiques sur **Oracle WebLogic Server**. L'intervention s'est déroulée dans un environnement hybride, combinant des pipelines CI/CD modernes via GitLab CI et une infrastructure d'entreprise traditionnelle basée sur des clusters WebLogic. 
+Ce projet concerne l’automatisation des déploiements d’applications Java EE critiques sur **Oracle WebLogic Server**. L'intervention s'est déroulée dans un environnement hybride, combinant des pipelines CI/CD modernes via GitLab CI et une infrastructure d'entreprise traditionnelle basée sur des clusters WebLogic.
 
 L’objectif principal était de réduire la friction entre les pratiques DevOps modernes et les contraintes opérationnelles d'une plateforme legacy.
 
@@ -79,14 +78,17 @@ flowchart TD
 Pour moderniser ce flux, il a fallu composer avec un ensemble de contraintes techniques et de sécurité strictes, inhérentes à l'architecture d'entreprise existante :
 
 ### Architecture & Réseau
+
 * **Isolation réseau stricte** : Le cluster WebLogic est isolé au sein d'un réseau dédié (ex. **VLAN 34**), tandis que les runners GitLab CI et autres outils d'administration résident sur un sous-réseau distinct (ex. **VLAN d'administration 192.168.44.0/24**). Aucun routage direct n'est autorisé entre ces deux zones pour les ports d'administration WebLogic.
 * **Infrastructure non modifiable** : Impossible de modifier la topologie des serveurs ou d'installer des agents tiers sur les serveurs WebLogic de production.
 
 ### CI/CD & Outillage
+
 * **Runners légers** : Les agents GitLab CI ne disposent pas du JDK ni des outils Oracle (le client de script `WLST` n'y est pas installé).
 * **Maintenance minimale** : Interdiction d'alourdir ou de modifier les images des runners de build avec des composants Oracle propriétaires.
 
 ### Sécurité
+
 * **Zéro secret en clair** : Interdiction absolue de faire transiter des identifiants d'administration WebLogic en clair ou de les stocker dans le dépôt Git.
 * **Flux contrôlés** : Obligation d'emprunter des canaux sécurisés et audités pour initier les déploiements.
 
@@ -151,7 +153,9 @@ flowchart TD
 La réalisation de cette architecture s'est faite à travers le développement d'un utilitaire dédié et une phase de validation rigoureuse en environnement simulé.
 
 ### L'outil : `weblogic-deployer`
+
 Plutôt que d'essayer d'intégrer les outils d'administration lourds d'Oracle dans le pipeline, j'ai développé un outil CLI autonome en Go nommé `weblogic-deployer`. Il s'inspire de la philosophie de Docker et Terraform :
+
 * **Binaire statique unique** : Compilé sans dépendance externe, il s'exécute directement sur n'importe quel runner GitLab CI minimal (ex. Alpine).
 * **Configuration TOML** : Le comportement est piloté de manière claire via un fichier de configuration structuré.
 
@@ -180,11 +184,14 @@ file = "/var/log/weblogic-deployer/deploy.log"
 ```
 
 ### Validation via Environnement de simulation
-Pour concevoir et tester la solution sans risquer d'impacter les serveurs actifs, la topologie WebLogic a été entièrement simulée localement. 
+
+Pour concevoir et tester la solution sans risquer d'impacter les serveurs actifs, la topologie WebLogic a été entièrement simulée localement.
+
 * Les VMs CentOS ont été provisionnées de manière déclarative avec **Terraform** via le provider **libvirt**.
 * Un premier **MVP sous forme de scripts Bash** a permis de valider rapidement les appels d'API d'administration et la logique d'orchestration, avant de pérenniser le tout en Go.
 
 ### Orchestration CI/CD et Runner Dédié
+
 L'exécution de la tâche `deploy-weblogic` au sein du pipeline GitLab CI s'appuie sur un **runner auto-hébergé (self-hosted)** dédié. Ce runner, ciblé à l'aide d'un tag spécifique dans le fichier `.gitlab-ci.yml`, est pré-configuré et possède tous les éléments nécessaires (droits réseau vers le bastion SSH, configurations locales) pour mener à bien l'exécution de `weblogic-deployer`.
 
 ```yaml
@@ -203,6 +210,7 @@ deploy-weblogic:
 ## Considérations de sécurité
 
 Parce que l'outil manipule des environnements critiques, la sécurité a été intégrée dès la phase de conception :
+
 * **Mécanisme SSH et Tunneling** : L'outil `weblogic-deployer` utilise une connexion SSH pour s'interfacer de manière sécurisée avec le cluster WebLogic, permettant d'initier un tunnel pour traverser la DMZ sans exposer le serveur d'administration. La connexion applique une vérification stricte de l'empreinte du serveur (`StrictHostKeyChecking yes`) afin de bloquer immédiatement la session en cas de modification suspecte de la clé d'hôte (protection MitM).
 * **Sécurisation stricte des clés SSH** : Les clés privées nécessaires à la connexion sont stockées dans les variables d'environnement de GitLab CI/CD. Elles sont configurées comme **protégées (protected variables)**, ce qui restreint leur accès unique au mainteneur du projet et limite leur utilisation aux branches et tags protégés (comme `main` ou les tags de release).
 * **Aucun secret exposé** : Les identifiants d'administration sensibles et tokens d'accès ne sont jamais écrits en clair et ne transitent pas par le dépôt de code.

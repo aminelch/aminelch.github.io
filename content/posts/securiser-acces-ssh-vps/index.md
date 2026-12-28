@@ -60,7 +60,7 @@ Voici une liste non exhaustive des directives que vous pouvez ajuster pour renfo
 
 Pour plus d'informations détaillées, consultez la documentation complète de [sshd_config](https://man.openbsd.org/sshd_config).
 
-## Démo 
+## Démo
 
 Pour illustrer cette configuration en action, j’ai utilisé une machine de test basée sur [debian-systemd](https://gitlab.com/cool-devops-stuff/debian-systemd), que je maintiens sous forme d’une image docker.
 Le provisionnement est entièrement automatisé grâce à mon utilitaire nommé [deploy.sh](https://gitlab.com/cool-devops-stuff/deploy.sh).
@@ -69,7 +69,7 @@ Cet utilitaire me permet de lancer rapidement un environnement de test reproduct
 
 1. Préparation de l'envrionnement de test
 
-```bash 
+```bash
 $- deploy -c 1; deploy -i 
 
 ================================== Container Info ==================================
@@ -84,7 +84,7 @@ $- deploy -c 1; deploy -i
 **INFO:** L'option `-c` permet de créer nombre arbitraire des conteneurs(ici un seul conteneur), tandis que `-i` affiche un tableau récapitulatif de l’état des conteneurs.
 {{< /alert >}}
 
-2. Affichage de la configuration par défaut
+1. Affichage de la configuration par défaut
 
 ```bash
 $- ssh eminix@172.17.0.2 -t grep --color=always  -i Permitroot /etc/ssh/sshd_config
@@ -94,7 +94,7 @@ PermitRootLogin yes
 Connection to 172.17.0.2 closed.
 ```
 
-3. Lancement du rôle
+1. Lancement du rôle
 
 ```bash
 $- ansible-playbook -i inventory-dev.yml  run_single_role.yml
@@ -147,7 +147,7 @@ test1                       : ok=3    changed=1    unreachable=0    failed=0    
 **INFO:** La commande `ansible-playbook -i inventory-dev.yml run_single_role.yml` exécute un playbook qui applique le rôle `ssh_config` — que nous venons de détailler — sur les hôtes définis dans l’inventaire `inventory-dev.yml`
 {{< /alert >}}
 
-4. Vérification de la nouvelle config
+1. Vérification de la nouvelle config
 
 ```bash
 $- ssh eminix@172.17.0.2 -t grep --color=always  -i 'Permitroot /etc/ssh/sshd_config'

@@ -33,18 +33,22 @@ Git est capable d'utiliser des clés SSH à la place de l'authentification par m
 push ou d'un pull avec des dépôts distants.
 
 ### Comment générer des clés SSH ?
+
 Il faut alors générer une paire de clé SSH via la commande: `ssh-keygen`
 
 A ce moment là, deux clés:
+
 - `id_rsa` : clé privé a conserver sur son PC et à ne surtout pas partager
 - `id_rsa.pub` : clé publique à envoyer sur les sur les machines avec lesquels vous voulez communiquer en SSH
 
 ### Mise en place du SSH sur Gitlab
+
 La première étape consiste à copier le contenu du la clé SSH publique.
 
 ```sh
 $- cat ~/.ssh/id_rsa|xclip -selection clipboard
 ```
+
 Si la commande [xclip](https://doc.ubuntu-fr.org/xclip) n’est pas déjà installée, vous pouvez utiliser n'importe quel
  éditeur de texte pour ouvrir le fichier et copier son contenu par la suite.
 
@@ -58,11 +62,13 @@ cette clé
 - Définir la date à partir de laquelle la clé ne sera pas utilisée pour s'authentifier.
 
 ### Vérifier que vous pouvez connecter
+
 - Ouvrez un terminal et exécutez cette commande:
 
 ```bash
 $- ssh -T git@gitlab.com
 ```
+
 Si c'est la première fois que vous vous connectez, vous devez vérifier l'authenticité de l'hôte GitLab.
 
 ```bash
@@ -78,4 +84,5 @@ Si c'est la première fois que vous vous connectez, vous devez vérifier l'authe
 ```bash
 $- ssh -T git@gitlab.com
 ```
+
 Vous devriez recevoir un message Welcome to GitLab, @username !

@@ -98,4 +98,3 @@ Lorsqu'un pipeline ne fonctionne pas comme prévu, il peut être utile de vérif
 ```bash
 printenv | sort
 ```
-

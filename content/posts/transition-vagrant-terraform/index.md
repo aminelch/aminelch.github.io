@@ -28,7 +28,6 @@ J'ai même pris le temps de contribuer au projet en proposant un [*Pull Request*
 
 Et honnêtement, je continue de penser que Vagrant reste un excellent outil.
 
-
 ## Vagrant, le pilier de mon homelab
 
 Je me rappelle encore de mes débuts. C’était l'époque où je lançais l'interface de [VirtualBox](https://www.virtualbox.org/) pour créer mes premières machines virtuelles. Clic après clic, je configurais manuellement les cartes réseau, je créais des pools de stockage pour y associer des disques virtuels, et j'installais mes OS. C'était la toute première fois que je provisionnais des ressources et, même si tout était entièrement manuel et graphique, c'était une révélation.
@@ -37,8 +36,6 @@ Pour automatiser cette couche locale et dépasser ces clics manuels, j'ai fini p
 
 ![Exécution du script de déploiement automatique du homelab](vm-provision.png)
 
-
-
 {{< alert >}}
 Ce lab m'a énormément servi pour apprendre plusieurs choses comme Ansible, les réseaux, Linux etc.
 {{< /alert >}}
@@ -46,6 +43,7 @@ Ce lab m'a énormément servi pour apprendre plusieurs choses comme Ansible, les
 ## Au-delà de la machine virtuelle : l'évolution de mes besoins
 
 Quand j'ai commencé à travailler davantage sur des environnements cloud, je me suis rendu compte que je ne pensais plus uniquement en termes de machines virtuelles isolées. Je voulais décrire et piloter une **infrastructure complète** :
+
 - Des réseaux virtuels et des sous-réseaux (VPC, subnets)
 - Du stockage managé ou distribué
 - Des clusters Kubernetes
@@ -54,11 +52,10 @@ Quand j'ai commencé à travailler davantage sur des environnements cloud, je me
 
 Bref, toutes les briques complexes qui composent une plateforme moderne. C'est là que **Terraform** est entré en jeu.
 
-
 Au-delà de ma préférence personnelle pour le [HCL](https://developer.hashicorp.com/terraform/language/syntax/configuration) (HashiCorp Configuration Language) par rapport au [Ruby](https://www.ruby-lang.org/en/), c'est la philosophie sous-jacente qui change tout.
 
-* [Vagrant](https://developer.hashicorp.com/vagrant)**(Impératif/Scripté)** : On décrit l'infrastructure à travers des scripts et des boucles en Ruby. On doit parfois gérer la logique de programmation pour configurer les machines.
-* **Terraform (Déclaratif)** : On décrit directement l'état souhaité de l'infrastructure. On ne dit pas à Terraform *comment* créer les ressources, on lui dit simplement *ce que l'on veut*. Terraform se charge ensuite de calculer le graphe des dépendances, de déterminer l'ordre de création et d'appliquer les changements nécessaires.
+- [Vagrant](https://developer.hashicorp.com/vagrant)**(Impératif/Scripté)** : On décrit l'infrastructure à travers des scripts et des boucles en Ruby. On doit parfois gérer la logique de programmation pour configurer les machines.
+- **Terraform (Déclaratif)** : On décrit directement l'état souhaité de l'infrastructure. On ne dit pas à Terraform *comment* créer les ressources, on lui dit simplement *ce que l'on veut*. Terraform se charge ensuite de calculer le graphe des dépendances, de déterminer l'ordre de création et d'appliquer les changements nécessaires.
 
 ### Comparaison rapide : Vagrant vs Terraform
 
@@ -92,18 +89,17 @@ resource "aws_instance" "web_server" {
 
 Avec Terraform, tout est déclaré dans des fichiers HCL lisibles, versionnés dans Git et facilement réutilisables sous forme de **modules**. Je peux faire évoluer cette infrastructure en modifiant simplement la description de son état, sans avoir à réécrire la logique d'exécution.
 
-
 ## Un workflow unique, peu importe le fournisseur
 
 Avec Vagrant, j'automatisais essentiellement mes labs locaux (VirtualBox, Libvirt, VMware).
 
 Avec Terraform, je décris une infrastructure de manière standardisée et **indépendante de la plateforme**. Que ma cible soit Proxmox dans mon *homelab*, [AWS](https://aws.amazon.com/fr/), [libvirt](https://libvirt.org/), [OpenStack](https://www.openstack.org/) ou même un cluster [Kubernetes](https://kubernetes.io/), je conserve exactement :
+
 1. La même philosophie de conception.
 2. Le même workflow (`terraform init`, `plan`, `apply`).
 3. Les mêmes mécanismes de collaboration (gestion du *state*).
 
 Chaque modification passe par Git (GitOps), les changements sont passés en revue via des *Pull Requests*, les modules sont partagés et l'ensemble est rigoureusement reproductible.
-
 
 Je ne considère pas cette transition comme un abandon définitif de Vagrant.
 

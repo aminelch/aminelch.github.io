@@ -56,6 +56,7 @@ Cela améliore la résilience en assurant un redémarrage automatique sans inter
 ### 3. Orchestration maîtrisée avec Docker Compose
 
 [Docker Compose](https://docs.docker.com/compose/) permet de déclarer des dépendances conditionnées à la santé des services :
+
 ```yaml
 depends_on:
   backend:
@@ -67,6 +68,7 @@ Cela garantit que le `frontend` ne démarre que lorsque le `backend` est vraimen
 ### 4. Meilleure observabilité
 
 L’état de santé devient accessible via :
+
 ```bash
 docker inspect --format='{{json .State.Health}}' <container_id>
 ```
@@ -82,6 +84,7 @@ Cela renforce la lisibilité et la maintenabilité de vos images Docker.
 ## Exemple : un health check HTTP d’un service web
 
 Dans un `Dockerfile` :
+
 ```Dockerfile
 HEALTHCHECK --interval=30s --timeout=5s --start-period=10s --retries=3 \
   CMD curl -f http://local.dev:8080/health || exit 1
@@ -102,7 +105,7 @@ services:
 
 Nativement, dans un script bash :
 
-```bash 
+```bash
 #!/usr/bin/env bash
 
 URL="http://local.dev:8080/health" # URL à tester
@@ -128,6 +131,7 @@ while true; do
   sleep $INTERVAL
 done
 ```
+
 {{< alert >}}
 **INFO:** Le script bash présenté est conçu pour tourner en boucle infinie et effectuer des vérifications régulières de la santé du service docker.
 {{< /alert >}}
@@ -137,6 +141,7 @@ Pour démarrer le script et le faire tourner en arrière-plan, vous pouvez utili
 ```bash
 nohup ./healthcheck.sh > /dev/null 2>&1 &
 ```
+
 📔 [Page de manuel de la commande nohup](https://www.gnu.org/software/coreutils/manual/html_node/nohup-invocation.html)
 
 ## Références

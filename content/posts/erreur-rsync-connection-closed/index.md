@@ -23,7 +23,6 @@ rsync: connection unexpectedly closed (0 bytes received so far) [sender]
 rsync error: unexplained error (code 255) at io.c(228) [sender=3.2.3]
 ```
 
-
 Avant de solutionner ce problème, il est important de connaître quelques points sur [rsync](https://rsync.samba.org/):
 
 - La synchronisation est unidirectionnelle, c’est-à-dire qu’elle copie les fichiers de la source en direction de la

@@ -13,11 +13,11 @@ description: >
     Comment une simple découverte est devenue une épopée dans Total Battle : clans, guerres d’alliances et quête d’Ayrine.
 ---
 
-Je suis tombé sur [**Total Battle**](https://totalbattle.com/) presque par hasard, alors que je cherchais un jeu pour occuper mes soirées. Ce 
+Je suis tombé sur [**Total Battle**](https://totalbattle.com/) presque par hasard, alors que je cherchais un jeu pour occuper mes soirées. Ce
 qui ne devait être qu’un simple divertissement est vite devenu une véritable passion. Au début, j’avançais à l’aveugle, perdant bêtement mes premières batailles par manque de stratégie. Mais peu à peu, j’ai compris les mécaniques, optimisé ma cité et surtout… j’ai rencontré mes premiers héros.
 
 Mon premier clan se trouvait dans le <u>K227</u>, il s’agissait du clan <u>KCL</u>, qui a ensuite changé de nom pour
-devenir <u>ACE</u>.  C’est là que j’ai commencé à explorer toutes les facettes du jeu. 
+devenir <u>ACE</u>.  C’est là que j’ai commencé à explorer toutes les facettes du jeu.
 
 Aujourd’hui, je fais partie d’un clan puissant dans un autre royaume, ce qui m’aide à développer ma stratégie, participer activement aux **événements de groupe** comme l’**Essor d’anciens**, les **raids collectifs** et le **COT** (où il est acceptable d’attaquer d’autres joueurs 1/5 ou plus).
 
@@ -29,20 +29,16 @@ Aujourd’hui, **Alrick** est mon général incontournable. Véritable mur défe
 
 ![](journal/tb/alrick.png)
 
-
 ## Stratégie et progression
 
-Mon objectif à moyen terme est d’obtenir **Ayrine**, un héros purement offensif capable d’attaquer et de voyager à 
-travers les royaumes sans aucune limite de distance. Pour l’acquérir, il faut soit acheter un pack à **52,2$**, 
+Mon objectif à moyen terme est d’obtenir **Ayrine**, un héros purement offensif capable d’attaquer et de voyager à
+travers les royaumes sans aucune limite de distance. Pour l’acquérir, il faut soit acheter un pack à **52,2$**,
 soit accumuler **1 million d’or** – ce qui est possible avec un farming efficace et des cadeaux réguliers du clan.
 
 ![](journal/tb/ayrine.png)
 
-
-> C’est un objectif ambitieux qui demande un travail constant et stratégique pour l’atteindre, surtout que j’ai déjà 
+> C’est un objectif ambitieux qui demande un travail constant et stratégique pour l’atteindre, surtout que j’ai déjà
 accumulé plus de **13millions** de score, ce qui me place sur une bonne trajectoire vers cette ambition.
-
-
 
 ### Haemon : l'amplificateur de clan
 
@@ -87,7 +83,6 @@ Voici un aperçu de mon évolution dans Total Battle au fil du temps :
 | 14-05-2026 | 421 697 415  | Niveau T8/ Déménagement vers k212|
 | 29-05-2026 | 470 320 118  | Déménagement vers k187|
 | 29-06-2026 | 576 402 810  | Monstres niveau IV|
-
 
 ## **Ressources Utiles**
 

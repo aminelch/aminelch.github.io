@@ -215,13 +215,13 @@ sudo apt update && sudo apt upgrade -y
 
 Voici un récapitulatif des meilleures pratiques pour sécuriser votre installation PostgreSQL sur Ubuntu :
 
-1.  **Mettre à jour le système et PostgreSQL**.
-2.  **Sécuriser l'utilisateur `postgres`** avec un mot de passe robuste.
-3.  **Restreindre l'accès externe** en configurant correctement `pg_hba.conf` et `postgresql.conf`.
-4.  **Configurer le pare-feu** pour limiter l'accès au port 5432.
-5.  **Utiliser SSL** pour sécuriser les connexions externes.
-6.  **Gérer les utilisateurs** avec le principe du moindre privilège.
-7.  **Mettre en place des sauvegardes régulières**.
-8.  **Mettre à jour PostgreSQL** régulièrement.
+1. **Mettre à jour le système et PostgreSQL**.
+2. **Sécuriser l'utilisateur `postgres`** avec un mot de passe robuste.
+3. **Restreindre l'accès externe** en configurant correctement `pg_hba.conf` et `postgresql.conf`.
+4. **Configurer le pare-feu** pour limiter l'accès au port 5432.
+5. **Utiliser SSL** pour sécuriser les connexions externes.
+6. **Gérer les utilisateurs** avec le principe du moindre privilège.
+7. **Mettre en place des sauvegardes régulières**.
+8. **Mettre à jour PostgreSQL** régulièrement.
 
 Suivre ces étapes vous permettra de maintenir une installation PostgreSQL robuste et sécurisée.

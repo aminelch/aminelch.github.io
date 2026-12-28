@@ -19,9 +19,7 @@ title: Bien configurer son SSH🔐
 ---
 ### Introduction
 
-
 Voici une démarche enrichie pour configurer SSH afin d'assurer une communication sécurisée entre deux serveurs.
-
 
 ### 1 : Générer une paire de clés SSH sur le serveur A
 
@@ -30,14 +28,17 @@ Sur le serveur A, génère une paire de clés SSH avec la commande suivante :
 ```bash
 ssh-keygen -t rsa
 ```
+
 Accepte les valeurs par défaut et laisse la passphrase vide pour une connexion sans mot de passe.
 
 ### 2 : Copier la clé publique sur le serveur B
+
 Utilise la commande suivante pour copier la clé publique du serveur A vers le serveur B :
 
 ```bash
 ssh-copy-id user@serverB
 ```
+
 Si vous un clef en particulier à ajouter
 
 ```bash
@@ -47,8 +48,8 @@ ssh-copy-id -i ~/.ssh/clef.pub user@serverB
 Remplace user par le nom d'utilisateur sur le serveur B et serverB par l'adresse IP ou le nom de domaine du serveur B.
 Cela ajoutera la clé publique à `~/.ssh/authorized_keys` sur le serveur B.
 
-
 ### 3 : Configurer le fichier ~/.ssh/config sur le serveur A
+
 Pour simplifier les connexions SSH, configure le fichier `~/.ssh/config` sur le serveur A :
 
 ```bash
@@ -76,4 +77,5 @@ Teste la connexion pour t'assurer que tout fonctionne correctement :
 ```bash
 ssh HerinuxServer
 ```
+
 Si tout est configuré correctement, tu devrais te connecter au serveur B sans avoir à entrer un mot de passe.

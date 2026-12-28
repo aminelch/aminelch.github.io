@@ -23,7 +23,7 @@ title: 'Mon expérience et mes acquis sur la certification LPI Linux Essentials 
 Dans le domaine de l'administration système, l'évolution des compétences est essentielle pour rester compétitif.
 Obtenir la certification LPI Linux Essentials a marqué un tournant dans ma carrière, validant mes compétences et renforçant ma confiance en tant que professionnel du DevOps..
 
-### Motivations et Contexte :
+### Motivations et Contexte
 
 Pour devenir un expert dans le monde [Linux](https://fr.wikipedia.org/wiki/Linux),  il est crucial de valider ses compétences auprès d'une autorité reconnue comme le LPI, et de progresser étape par étape dans le cursus.
 Mon rôle va au-delà de l’administration système : je mets en place et configure des architectures applicatives tout en optimisant les performances de l’infrastructure. La certification [LPI Linux Essentials](https://www.lpi.org/fr/our-certifications/linux-essentials-overview/) a donc été une étape naturelle pour formaliser mon expertise et me préparer à de nouveaux défis.
@@ -32,15 +32,13 @@ Mon rôle va au-delà de l’administration système : je mets en place et confi
 
 Utilisant Linux quotidiennement dans mon travail sur [Debian](https://www.debian.org) et à domicile avec [Ubuntu](https://ubuntu.com/), je n’ai pas eu besoin d’une préparation intensive pour la certification [LPI Linux Essentials](https://www.lpi.org/fr/our-certifications/linux-essentials-overview/).
 
-Pour rafraîchir mes connaissances, j’ai principalement consulté la documentation officielle de [LPI ](https://www.lpi.org/). Toutefois, j’ai rencontré des complications avec la plateforme [PearsonOnVue](https://www.pearsonvue.com/),
+Pour rafraîchir mes connaissances, j’ai principalement consulté la documentation officielle de [LPI](https://www.lpi.org/). Toutefois, j’ai rencontré des complications avec la plateforme [PearsonOnVue](https://www.pearsonvue.com/),
 qui imposait des prérequis techniques spécifiques, notamment en matière de connexion internet et de configuration de pare-feu.
 Ces difficultés ont entraîné le report de mon examen en ligne, prévu pour durer une heure et comporter 40 questions.
-
 
 Le jour de l'examen, une vague de nervosité et d'excitation m'a envahi. Les questions couvraient un large éventail de sujets.
  L'examen m'a semblé très représentatif des compétences pratiques essentielles pour évoluer efficacement dans un environnement Linux.
  Un défi supplémentaire a été la nécessité de passer l'examen en français après avoir révisé principalement en anglais.
-
 
  La différence de langue a été perturbante non pas au niveau des commandes, mais surtout pour la compréhension des questions.
  Il serait bénéfique que les rédacteurs de l'examen utilisent des phrases plus simples pour éviter ces ambiguïtés linguistiques.
@@ -60,7 +58,7 @@ Au-delà des compétences techniques, cette certification a également tracé la
 prochain objectif dans ce parcours est la certification [LPIC-1 (Linux Administrator)](https://www.lpi.org/fr/our-certifications/lpic-1-overview/), qui approfondit davantage les concepts que j'ai abordés avec l'Essentials.
 
 ### Conclusion
+
 Pour ceux qui envisagent de suivre cette voie, mon conseil est simple :
 **Préparez-vous avec rigueur, car les compétences que vous acquérez en cours de route vous serviront bien au-delà de
 l'examen**🚀.
-

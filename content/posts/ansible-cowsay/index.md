@@ -8,7 +8,7 @@ title: >
 tags: [ansible, automatisation, cowsay, configuration, playbook]
 ---
 
-Lors de mes explorations avec [Ansible](https://docs.ansible.com/ansible/latest/getting_started/index.html), cet outil magique d'automatisation, j'ai découvert une fonctionnalité amusante qui peut égayer l'exécution de vos playbooks. Par défaut, Ansible utilise [Cowsay](https://en.wikipedia.org/wiki/Cowsay) pour afficher certains messages, généralement avec une vache 🐮. 
+Lors de mes explorations avec [Ansible](https://docs.ansible.com/ansible/latest/getting_started/index.html), cet outil magique d'automatisation, j'ai découvert une fonctionnalité amusante qui peut égayer l'exécution de vos playbooks. Par défaut, Ansible utilise [Cowsay](https://en.wikipedia.org/wiki/Cowsay) pour afficher certains messages, généralement avec une vache 🐮.
 
 **Mais saviez-vous qu'il est possible de diversifier ces affichages ?**
 
@@ -56,5 +56,6 @@ En explorant ces options, vous pouvez personnaliser l'affichage de vos playbooks
 En parallèle de mes expérimentations avec [Ansible](https://docs.ansible.com/ansible/latest/getting_started/index.html) et [Cowsay](https://en.wikipedia.org/wiki/Cowsay), j'ai également travaillé sur un rôle Ansible dédié à la configuration de [SSH](https://en.wikipedia.org/wiki/Secure_Shell), notamment pour sécuriser l'accès en désactivant la connexion directe de l'utilisateur root. Vous pouvez le retrouver ici : 🔗 [SSH Config](https://github.com/aminelch/ssh_config)
 
 ## Sources
+
 - [Ansible FAQ](https://docs.ansible.com/ansible/latest/reference_appendices/faq.html#how-do-i-disable-cowsay)
 - [Ansible Configuration Settings](https://docs.ansible.com/ansible/latest/reference_appendices/config.html#ansible-cow-acceptlist)

@@ -33,7 +33,6 @@ En tant que passionné d'architecture applicative, j'admire profondément les ou
  la gestion de l'infrastructure. Parmi ceux-ci, [Vagrant](https://www.vagrantup.com/) se distingue comme un outil
  particulièrement bénéfique tant pour les développeurs que pour les équipes DevOps. Vagrant m'a aidé à simuler des environnements de développement et à gérer mon infrastructure virtualisée de manière efficace et reproductible. Voici ses principaux atouts:
 
-
 1. **Portabilité** : Vagrant permet de créer des environnements de développement identiques sur différentes machines,facilitant ainsi la portabilité du code.
 
 2. **Facilité d'utilisation** : Grâce à des fichiers de configuration simples (Vagrantfile), il est facile de définir et de gérer des machines virtuelles.
@@ -51,8 +50,7 @@ cycle de vie des machines virtuelles (vm).
 🔎 Pour voir la liste complète des commandes CLI de Vagrant, veuillez consulter le lien suivant : [https://developer
 .hashicorp.com/vagrant/docs/cli](https://developer.hashicorp.com/vagrant/docs/cli)
 
-
-7. **Communauté et écosystème riche** : Une vaste communauté et une multitude de plugins augmentent les capacités de
+1. **Communauté et écosystème riche** : Une vaste communauté et une multitude de plugins augmentent les capacités de
 Vagrant.
 
 ### Vagrant vs Docker
@@ -68,6 +66,7 @@ Dans des environnements très orientés microservices, Docker peut être attraya
 Tant Vagrant que Docker disposent d'une vaste bibliothèque d'images ou de boxes contribuées par la communauté parmi lesquelles choisir.
 
 ### Vagrant vs Terraform
+
 Vagrant et [Terraform](https://www.terraform.io/) sont tous deux des projets développés par [HashiCorp](https://www.hashicorp.com/). Vagrant est
 un outil axé sur la gestion
 des environnements de développement, tandis que Terraform est un outil pour la construction d'infrastructure.

@@ -59,4 +59,5 @@ envers mon développement professionnel continu.
 ![](cat-funny-cat.gif)
 
 ### Le mot de la fin
+
 Je trouve toujours autant de plaisir à partager mes connaissances et je suis déterminé à poursuivre en 2024 sur les mêmes thématiques : Cloud, DevOps, PHP, CI/CD, Linux et bien d'autres encore.

@@ -27,8 +27,8 @@ Un PATH illisible avec des doublons. 😅
 
 ## Centraliser la configuration
 
-1.  **Variables et PATH** → dans un fichier commun (`~/.profile`) sourcé par tous les shells.
-2.  **Alias et fonctions** → dans un fichier séparé (`~/.alias`) sourcé aussi par Bash et Zsh.
+1. **Variables et PATH** → dans un fichier commun (`~/.profile`) sourcé par tous les shells.
+2. **Alias et fonctions** → dans un fichier séparé (`~/.alias`) sourcé aussi par Bash et Zsh.
 
 **Exemple de fichier `.alias` :**
 
@@ -69,13 +69,13 @@ Cette fonction garde ton PATH propre, même après plusieurs rechargements du sh
 
 Bash et Zsh ne chargent pas leurs fichiers de configuration de la même manière, et distinguent principalement deux types de sessions :
 
-1.  **Shell de connexion (Login Shell)** : Démarré lors d'une connexion (ex: SSH).
-    *   **Bash** cherche et exécute le premier fichier trouvé dans cet ordre : `~/.bash_profile`, `~/.bash_login`, puis `~/.profile`.
-    *   **Zsh** exécute `~/.zprofile`.
+1. **Shell de connexion (Login Shell)** : Démarré lors d'une connexion (ex: SSH).
+    * **Bash** cherche et exécute le premier fichier trouvé dans cet ordre : `~/.bash_profile`, `~/.bash_login`, puis `~/.profile`.
+    * **Zsh** exécute `~/.zprofile`.
 
-2.  **Shell interactif (Non-Login Shell)** : Démarré après la connexion (ex: nouvel onglet du terminal).
-    *   **Bash** exécute `~/.bashrc`.
-    *   **Zsh** exécute `~/.zshrc`.
+2. **Shell interactif (Non-Login Shell)** : Démarré après la connexion (ex: nouvel onglet du terminal).
+    * **Bash** exécute `~/.bashrc`.
+    * **Zsh** exécute `~/.zshrc`.
 
 C'est pour cette raison qu'on place les **exports de variables (`PATH`, etc.) dans `~/.profile`** (compatible avec les deux) et les **alias/fonctions dans un fichier `.alias`** qui sera "sourcé" par `~/.bashrc` et `~/.zshrc`.
 
@@ -105,11 +105,11 @@ De cette manière, peu importe le shell démarré ou le type de session, votre c
 
 ## Les bénéfices
 
-*   **Cohérence** : mêmes alias, mêmes variables, mêmes chemins partout.
-*   **Simplicité** : un seul fichier à maintenir.
-*   **Portabilité** : transfert facile vers une nouvelle machine (Linux, macOS…).
-*   **Productivité** : un terminal prêt à l’emploi, zéro surprise.
+* **Cohérence** : mêmes alias, mêmes variables, mêmes chemins partout.
+* **Simplicité** : un seul fichier à maintenir.
+* **Portabilité** : transfert facile vers une nouvelle machine (Linux, macOS…).
+* **Productivité** : un terminal prêt à l’emploi, zéro surprise.
 
-👉 En centralisant vos fichiers (`.profile`, `.alias`), vous préparez une configuration commune **portable entre OS et entre shells**. Résultat : un environnement cohérent et facilement exportable, que vous soyez sous Bash ou Zsh, sur une machine existante ou toute nouvelle. 
+👉 En centralisant vos fichiers (`.profile`, `.alias`), vous préparez une configuration commune **portable entre OS et entre shells**. Résultat : un environnement cohérent et facilement exportable, que vous soyez sous Bash ou Zsh, sur une machine existante ou toute nouvelle.
 
 Vous pouvez retrouver l'intégralité de mes configurations et de mes alias directement sur mon [dépôt dotfiles](https://gitlab.com/aminelch/dotfiles).

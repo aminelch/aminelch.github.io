@@ -32,17 +32,14 @@ C'est comme si l'antivirus disait :
 
 Eh oui,<s>Micro$oft</s>, c'est un peu la maison avec des fenêtres mal verrouillées et des backdoors discrètement installées🫣.
 
-
 Et puis, il y a ces moments où ton antivirus te crie :
 
 **Attention, un fichier est mis en quarantaine⚠️⚠️⚠️**
-
 
 C'est un peu comme si un vendeur de voitures d'occasion te disait :
 >Pas de panique, cette voiture a juste besoin d'un petit nettoyage
 
  Mais en réalité, tu te demandes si elle ne cache pas un moteur qui fume et des freins qui ne fonctionnent plus. 😅
-
 
 <div style="text-align:center">
   <img src="/p/stop-harcelement-numerique/harcelement-1.png" alt="" style="width:100%;">

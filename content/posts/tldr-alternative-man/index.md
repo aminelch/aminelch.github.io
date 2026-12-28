@@ -34,7 +34,6 @@ C’est là que **TLDR-pages** entre en jeu : une documentation communautaire pl
 Dans ce billet orienté [CLI](/tags/cli-tools/), je vous propose une plongée dans TLDR-pages.
 Nous verrons comment l’installer proprement, que vous soyez sur une Debian minimaliste ou un Arch full-custom, avant de passer à des cas d’usage concrets en terminal.
 
-
 ## Qu'est-ce que TLDR-pages ?
 
 [TLDR-pages](https://tldr.sh/) (**Too Long; Didn't Read**) est une collection de pages d'aide pour commandes CLI. Chaque pages propose :
@@ -51,13 +50,13 @@ Nous verrons comment l’installer proprement, que vous soyez sur une Debian min
 
 Parmi les nombreux clients disponibles pour TLDR-pages, le client Python ([tldr-python-client](https://github.com/tldr-pages/tldr-python-client)) est particulièrement pratique pour les systèmes [Unix](https://unix.org/)/[Linux](https://www.linuxfoundation.org/) où l'interpréteur [Python](https://www.python.org/) est généralement préinstallé par défaut.
 
-1. ### Installation simple et répandue avec Python 
+1. ### Installation simple et répandue avec Python
 
 ```bash
 pip install tldr
 ```
 
-2. ### Méthode alternative avec Node.js
+1. ### Méthode alternative avec Node.js
 
 ```bash
 npm install -g tldr
@@ -84,6 +83,7 @@ $ tldr tar
 # Afficher la page d'une commande avec une plateforme cible (par exemple, linux)
 $ tldr --platform linux cp
 ```
+
 ## Conclusion
 
 **TLDR-pages** est devenu pour moi [un réflexe quotidien](/projects/contributions-opensource/#tldr-pages): il simplifie l’accès à la documentation CLI avec des exemples clairs, à jour et directement exploitables. C’est un compagnon naturel aux pages [man]( https://man7.org/linux/man-pages/).

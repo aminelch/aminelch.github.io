@@ -20,9 +20,9 @@ tags:
 
 ## Penser les systèmes au-delà du code
 
-Curieux et passionné d’informatique, je suis Amine, quelqu’un qui aime comprendre ce qui se passe derrière chaque ligne de code et chaque système qui tourne. J’ai commencé par le développement, mais très vite j’ai réalisé que coder n’était qu’une partie de l’histoire : le vrai défi, c’est que ce code fonctionne dans le monde réel, survive aux erreurs et reste compréhensible pour quelqu’un d’autre demain. Linux, le DevOps et le cloud sont devenus mes terrains de jeu, des espaces pour observer, automatiser et simplifier, parce que la complexité inutile ne mérite pas sa place. 
+Curieux et passionné d’informatique, je suis Amine, quelqu’un qui aime comprendre ce qui se passe derrière chaque ligne de code et chaque système qui tourne. J’ai commencé par le développement, mais très vite j’ai réalisé que coder n’était qu’une partie de l’histoire : le vrai défi, c’est que ce code fonctionne dans le monde réel, survive aux erreurs et reste compréhensible pour quelqu’un d’autre demain. Linux, le DevOps et le cloud sont devenus mes terrains de jeu, des espaces pour observer, automatiser et simplifier, parce que la complexité inutile ne mérite pas sa place.
 
-Entre mon NAS qui héberge mes tests et mon PC perso où je bricole des environnements maison, je transforme des idées en systèmes fonctionnels et observables. 
+Entre mon NAS qui héberge mes tests et mon PC perso où je bricole des environnements maison, je transforme des idées en systèmes fonctionnels et observables.
 
 ![](homelab.png)
 
@@ -37,6 +37,7 @@ J’utilise l’open source, non pas par mode, mais pour la transparence et la l
 Ce blog est un espace de réflexion autour des systèmes informatiques, de leur conception à leur exploitation.
 
 Je n’y publie pas de tutoriels rapides ni de solutions toutes faites. L’objectif est de comprendre en profondeur le **pourquoi** et le **comment** :
+
 - pourquoi certaines architectures tiennent dans le temps
 - pourquoi d’autres deviennent difficiles à maintenir
 - et comment construire des systèmes simples, fiables et évolutifs
@@ -44,6 +45,7 @@ Je n’y publie pas de tutoriels rapides ni de solutions toutes faites. L’obje
 ### 🧠 Ligne éditoriale
 
 Les sujets abordés s’articulent autour de :
+
 - l’architecture applicative et système
 - le DevOps et l’automatisation
 - le cloud et ses abstractions
@@ -64,8 +66,8 @@ Ce site repose sur des choix simples et maîtrisés :
 
 Le blog utilise une adaptation du thème **Congo**, créé par James Panther.
 
-- Version originale : https://github.com/jpanther/congo
-- Version adaptée : https://github.com/aminelch/aminelch.github.io
+- Version originale : <https://github.com/jpanther/congo>
+- Version adaptée : <https://github.com/aminelch/aminelch.github.io>
 
 ### 📊 Statistiques et vie privée
 
@@ -80,6 +82,6 @@ L’objectif est uniquement de comprendre l’usage du site.
 
 Ce favicon a été généré à partir des graphiques open source Twemoji (Twitter), sous licence CC-BY 4.0 :
 
-- https://github.com/twitter/twemoji
-- https://github.com/twitter/twemoji/blob/master/assets/svg/1f47e.svg
-- https://creativecommons.org/licenses/by/4.0/
+- <https://github.com/twitter/twemoji>
+- <https://github.com/twitter/twemoji/blob/master/assets/svg/1f47e.svg>
+- <https://creativecommons.org/licenses/by/4.0/>
