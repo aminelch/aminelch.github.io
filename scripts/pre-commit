@@ -1,0 +1,21 @@
+#!/bin/bash
+set -e
+
+STAGED_MD=$(git diff --cached --name-only --diff-filter=ACM -- 'content/**/*.md')
+
+if [ -z "$STAGED_MD" ]; then
+  exit 0
+fi
+
+echo "Linting staged Markdown files..."
+if command -v markdownlint-cli2 >/dev/null 2>&1; then
+  echo "$STAGED_MD" | xargs markdownlint-cli2
+else
+  echo "$STAGED_MD" | xargs npx --yes markdownlint-cli2
+fi
+
+if [ $? -ne 0 ]; then
+  echo ""
+  echo "Markdown lint failed. Run 'make lint-md-fix' to auto-fix issues."
+  exit 1
+fi
