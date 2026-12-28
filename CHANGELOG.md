@@ -9,6 +9,10 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/),
 
 - ✨ Add post: Soutenir l'Open Source autrement ([2485421](https://github.com/aminelch/aminelch.github.io/commit/2485421b316b5f945794bae524a3faee2adb18b1))
 
+### 🔧 Maintenance
+
+- 🔧 Add fieldnotes link to footer and update Makefile clean target ([31538b2](https://github.com/aminelch/aminelch.github.io/commit/31538b248a29f7eda51a226d8748726b5ae079c5))
+
 ## [1.1.1] - 2026-12-28
 
 ### 🐛 Bug Fixes
