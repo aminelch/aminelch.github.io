@@ -1,6 +1,12 @@
 # Changelog
 
 All notable changes to this project will be documented in this file.
+## [Unreleased]
+
+### 👷 CI/CD
+
+- ci: add PR labeler workflow ([9249c0a](https://github.com/aminelch/aminelch.github.io/commit/9249c0a6de5c9105251e79dfd2a91671d580493a))
+
 ## [1.0.1] - 2026-12-28
 
 ### 🐛 Bug Fixes
