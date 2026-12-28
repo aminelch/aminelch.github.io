@@ -12,6 +12,7 @@ All notable changes to this project will be documented in this file.
 - 🔧 Configure markdownlint rules for Hugo content ([c81acd0](https://github.com/aminelch/aminelch.github.io/commit/c81acd023947e7d4f16fffe7f8180a2ff424251c))
 - 🔧 Add cliff.toml to include full gitmoji history in CHANGELOG ([25f772d](https://github.com/aminelch/aminelch.github.io/commit/25f772d219af4876ddf11d34d23c002f68c65fd2))
 - 🔧 Add emoji icons to CHANGELOG section headers in cliff.toml ([a0fdafb](https://github.com/aminelch/aminelch.github.io/commit/a0fdafb06775840c120067ac209d8457952db50a))
+- 🔧 Add Renovate custom manager for Hugo version in CI ([114c204](https://github.com/aminelch/aminelch.github.io/commit/114c20417dccc48c8b14d1564f1cc9b53cb95017))
 
 ## [1.0.0] - 2026-12-28
 
