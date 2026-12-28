@@ -13,6 +13,10 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/),
 
 - 📝 Update CHANGELOG header in cliff.toml ([36b8379](https://github.com/aminelch/aminelch.github.io/commit/36b8379b55c304d2e55fe6ee14f847348891f511))
 
+### 🔧 Maintenance
+
+- 🔧 Add .editorconfig for consistent formatting ([b2b43a8](https://github.com/aminelch/aminelch.github.io/commit/b2b43a8d5c1d580f930e7d610e8ad8cbe68b26d2))
+
 ## [1.0.1] - 2026-12-28
 
 ### 🐛 Bug Fixes
