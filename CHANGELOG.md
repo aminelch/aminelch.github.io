@@ -5,11 +5,11 @@ All notable changes to this project will be documented in this file. Things that
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/), and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 ## [Unreleased]
 
-### 👷 CI/CD
+### ✨ Features
 
-- 👷 Add GitHub Actions workflow to create releases on tag push ([3a1f5be](https://github.com/aminelch/aminelch.github.io/commit/3a1f5beb76a7e1bca220a21e0ebe4152e04b7fd7))
+- ✨ Add post: Soutenir l'Open Source autrement ([2485421](https://github.com/aminelch/aminelch.github.io/commit/2485421b316b5f945794bae524a3faee2adb18b1))
 
-## [1.1.0] - 2026-12-28
+## [1.1.1] - 2026-12-28
 
 ### 🐛 Bug Fixes
 
@@ -18,6 +18,7 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/),
 ### 👷 CI/CD
 
 - ci: add PR labeler workflow ([9249c0a](https://github.com/aminelch/aminelch.github.io/commit/9249c0a6de5c9105251e79dfd2a91671d580493a))
+- 👷 Add GitHub Actions workflow to create releases on tag push ([3a1f5be](https://github.com/aminelch/aminelch.github.io/commit/3a1f5beb76a7e1bca220a21e0ebe4152e04b7fd7))
 
 ### 📝 Documentation
 
