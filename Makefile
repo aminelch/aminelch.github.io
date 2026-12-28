@@ -1,5 +1,5 @@
 PRECOMMIT_HOOK := .git/hooks/post-commit
-HOOK_SOURCE := post-commit
+HOOK_SOURCE := ./scripts/post-commit
 
 .PHONY: help
 help:
@@ -53,4 +53,3 @@ clean:
 about:
 	@echo "Author: Amine LOUHICHI"
 	@echo "This project is maintained by Amine LOUHICHI. For any inquiries, please contact at aminelch@pm.me."
-	
