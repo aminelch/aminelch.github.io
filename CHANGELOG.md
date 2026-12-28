@@ -5,6 +5,10 @@ All notable changes to this project will be documented in this file. Things that
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/), and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 ## [Unreleased]
 
+### 🐛 Bug Fixes
+
+- 🐛 Use pull_request trigger instead of pull_request_target in PR ([4e94f17](https://github.com/aminelch/aminelch.github.io/commit/4e94f1703a36df30fbe60a2e155d62e252c7ebca))
+
 ### 👷 CI/CD
 
 - ci: add PR labeler workflow ([9249c0a](https://github.com/aminelch/aminelch.github.io/commit/9249c0a6de5c9105251e79dfd2a91671d580493a))
