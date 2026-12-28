@@ -54,7 +54,7 @@ Si la commande [xclip](https://doc.ubuntu-fr.org/xclip) n’est pas déjà insta
 
 - Rendez vous dans la rubrique **Clés SSH**
 
-![](posts/acceder-en-ssh-a-vos-depots-git-distants/screen-gitlab.png)
+![](/posts/acceder-en-ssh-a-vos-depots-git-distants/screen-gitlab.png)
 
 - Collez la clé que vous avez copié dans la zone de texte **Key**, puis choisissez un titre pour identifier facilement
 cette clé

@@ -56,7 +56,7 @@ envers mon développement professionnel continu.
 - [Ansible pour DevOps](https://www.udemy.com/certificate/UC-f878d0bd-5849-4103-b8dc-b569cd5bdd9b/)
 - [Rest API Design, Management, Minitoring & Analytics](https://udemy-certificate.s3.amazonaws.com/pdf/UC-4fd3d8ef-c6ea-4e10-834e-8bb90479747e.pdf)
 
-![](cat-funny-cat.gif)
+![](/cat-funny-cat.gif)
 
 ### Le mot de la fin
 

@@ -32,8 +32,8 @@ Pourquoi ? Parce qu’il appliquait la modification à tous les comptes y compri
 
 C’est à ce moment-là que j’ai compris que l'IA peut être un excellent compagnon de pair programming, mais elle ne connaît ni ton contexte, ni tes contraintes de sécurité.
 
-![](prompt-gpt1.png)
-![](prompt-gpt2.png)
+![](/prompt-gpt1.png)
+![](/prompt-gpt2.png)
 
 <!-- La vraie valeur, c’est l’humain qui revoit, corrige et ajoute les garde-fous. -->
 Dans mon cas, j’ai modifié le script pour :

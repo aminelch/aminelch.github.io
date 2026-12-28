@@ -44,7 +44,7 @@ Nous verrons comment l’installer proprement, que vous soyez sur une Debian min
 
 **Voici un aperçu de ce que donne `tldr ssh` :**
 
-![](tldr.png)
+![](/tldr.png)
 
 ## Installation
 
