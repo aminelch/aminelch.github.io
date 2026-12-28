@@ -3,6 +3,10 @@
 All notable changes to this project will be documented in this file.
 ## [Unreleased]
 
+### 👷 CI/CD
+
+- 👷 Add GitHub Actions workflow to mirror repo to GitLab ([87edace](https://github.com/aminelch/aminelch.github.io/commit/87edace3f2cc9ec1bfa5d53d4b0ccd7adca497fa))
+
 ### 📝 Documentation
 
 - docs: update contact email in ([3e432b4](https://github.com/aminelch/aminelch.github.io/commit/3e432b4c583a133abffa41a9be11e43c9e5bbf62))
