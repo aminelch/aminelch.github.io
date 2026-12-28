@@ -3,6 +3,10 @@
 All notable changes to this project will be documented in this file.
 ## [Unreleased]
 
+### 🐛 Bug Fixes
+
+- 🐛 Move content images to static/ and fix Markdown image paths ([57aba8f](https://github.com/aminelch/aminelch.github.io/commit/57aba8f601cb3b8d0767eea260e71c3a523a77a9))
+
 ### 👷 CI/CD
 
 - 👷 Add GitHub Actions workflow to mirror repo to GitLab ([87edace](https://github.com/aminelch/aminelch.github.io/commit/87edace3f2cc9ec1bfa5d53d4b0ccd7adca497fa))
