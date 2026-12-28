@@ -1,11 +1,17 @@
 # Changelog
 
-All notable changes to this project will be documented in this file.
+All notable changes to this project will be documented in this file. Things that need particular attention when upgrading from a prior version are marked ⚠️.
+
+The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/), and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 ## [Unreleased]
 
 ### 👷 CI/CD
 
 - ci: add PR labeler workflow ([9249c0a](https://github.com/aminelch/aminelch.github.io/commit/9249c0a6de5c9105251e79dfd2a91671d580493a))
+
+### 📝 Documentation
+
+- 📝 Update CHANGELOG header in cliff.toml ([36b8379](https://github.com/aminelch/aminelch.github.io/commit/36b8379b55c304d2e55fe6ee14f847348891f511))
 
 ## [1.0.1] - 2026-12-28
 
