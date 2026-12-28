@@ -3,49 +3,31 @@
 All notable changes to this project will be documented in this file.
 ## [Unreleased]
 
-### Maintenance
+### 🔧 Maintenance
 
 - 🔧 Configure markdownlint rules for Hugo content ([c81acd0](https://github.com/aminelch/aminelch.github.io/commit/c81acd023947e7d4f16fffe7f8180a2ff424251c))
 - 🔧 Add cliff.toml to include full gitmoji history in CHANGELOG ([25f772d](https://github.com/aminelch/aminelch.github.io/commit/25f772d219af4876ddf11d34d23c002f68c65fd2))
+- 🔧 Add emoji icons to CHANGELOG section headers in cliff.toml ([a0fdafb](https://github.com/aminelch/aminelch.github.io/commit/a0fdafb06775840c120067ac209d8457952db50a))
 
 ## [1.0.0] - 2026-12-28
 
-### CI/CD
+### 🎨 Styling
+
+- 🎨 Fix Markdown formatting across content ([34e1577](https://github.com/aminelch/aminelch.github.io/commit/34e15773e00da10ead9507e1c381eee5e6ef0de6))
+
+### 👷 CI/CD
 
 - 👷 Add GitHub Actions workflow for CHANGELOG.md generation ([1b84011](https://github.com/aminelch/aminelch.github.io/commit/1b84011ff33b38957085f1e47138f440c7cd8b3f))
 - 👷 Add GitHub Actions workflow for Markdown linting ([ed3f441](https://github.com/aminelch/aminelch.github.io/commit/ed3f441816c345b4d532322a1469937b3ae00c4c))
 
-### Documentation
+### 📝 Documentation
 
 - 📝 Edit whoami page ([50212e6](https://github.com/aminelch/aminelch.github.io/commit/50212e6338945f4b26683a91add7b1530f65e700))
 - 📝 Edit posts ([bb64026](https://github.com/aminelch/aminelch.github.io/commit/bb64026e1a46ac7f67a759a17df8da333bdb3e41))
 - 📝 Edit acceder-a-vos-depots-en-ssh post ([d44d834](https://github.com/aminelch/aminelch.github.io/commit/d44d8340830d5592bf206e0874145f3ce0d6dc43))
 - 📝 Add status badges to README and update CONTRIBUTING guide ([5cb5068](https://github.com/aminelch/aminelch.github.io/commit/5cb5068100d8b0e1cba2188e7eaa964e2284923f))
 
-### Maintenance
-
-- 🔧 Fix deprecation in the author key in site configuration ([2676f6c](https://github.com/aminelch/aminelch.github.io/commit/2676f6ce7b1573118cc0e45737f50baedff63da6))
-- 🔧 Configure theme ([0dd3616](https://github.com/aminelch/aminelch.github.io/commit/0dd36163f290f58794462f9bff9a48d15e51b528))
-- 🔧 Moove bien-configurer-son-ssh post ([48e6f10](https://github.com/aminelch/aminelch.github.io/commit/48e6f104fd305041bc5048fc3e932fd157325500))
-- 🔧 Adjust theme parameters ([326363a](https://github.com/aminelch/aminelch.github.io/commit/326363ae82fcdad44adf4fcbd5d9fe7d5e2b394a))
-- 🔧 Fix icon not found ([972cec8](https://github.com/aminelch/aminelch.github.io/commit/972cec87e96e98056a9f762db2d7e09887ce91db))
-- 🔧 Fix deprecation in GitLab artifact actions ([9e28e25](https://github.com/aminelch/aminelch.github.io/commit/9e28e2562b7a7754c0f4d77c69ba24faa6a5de23))
-- 🔧 Fix deprecation in GitLab artifact actions - step2 ([3cdca89](https://github.com/aminelch/aminelch.github.io/commit/3cdca89b0a3de377c9e3ca65adc1f4c1263fd16b))
-- 🔧 Fix deprecation in GitLab artifact actions - step3 ([12a3c6c](https://github.com/aminelch/aminelch.github.io/commit/12a3c6cc23fce00c7fae7cf1480b1be895ee25f8))
-- 🔧 optimize post slugs for SEO and update links ([a219f51](https://github.com/aminelch/aminelch.github.io/commit/a219f51ebd67ed79877dcb86b3444ae6bb9c4ad2))
-- 🔧 optimize post slugs for SEO and update links ([04aac45](https://github.com/aminelch/aminelch.github.io/commit/04aac45a94b5adc599363f0f38c49a8a806eb0b2))
-- 🔧 optimize post slugs for SEO and update links ([35c48fd](https://github.com/aminelch/aminelch.github.io/commit/35c48fdf85883a95776c1556f1ca75820788dccb))
-- 🔧 optimize post slugs for SEO and update links ([34b3b81](https://github.com/aminelch/aminelch.github.io/commit/34b3b818bb95cd45c5ec201d17ea18baf930cf8a))
-- 🔧 Update Congo theme and migrate to Git submodule ([ba0b61b](https://github.com/aminelch/aminelch.github.io/commit/ba0b61b1b0dacb32a85f4dd97969bb1913d875f2))
-- 🔧 Update Hugo version in GitHub Actions workflow ([a21100d](https://github.com/aminelch/aminelch.github.io/commit/a21100de6d6b5b7b92e67e0497b3f0f10a0a1559))
-- 🔧 Update avatar and fix site config ([9a4b4c6](https://github.com/aminelch/aminelch.github.io/commit/9a4b4c615af603fc8691b043c94020640d34a296))
-- 🔧 Update avatar and fix site config ([0240207](https://github.com/aminelch/aminelch.github.io/commit/02402076e175c6f0398ecfb0f5cceaf1f519c926))
-- 🔧 Update blog color scheme ([93d1e24](https://github.com/aminelch/aminelch.github.io/commit/93d1e24dd5a2286540996f9e9ba5d9a35de17389))
-- Update module github.com/gohugoio/hugo to v0.173.2 ([d6afade](https://github.com/aminelch/aminelch.github.io/commit/d6afade4ad61b95eb70da451c21eca41db7ddbff))
-- chore(makefile): update HOOK_SOURCE path to ./scripts/post-commit ([1cc2dd1](https://github.com/aminelch/aminelch.github.io/commit/1cc2dd1ad99b13369a993603c8eeed710f670823))
-- 🔧 Organize Makefile by category, add colors and lint targets ([f8c4dc7](https://github.com/aminelch/aminelch.github.io/commit/f8c4dc73bc0cd65e8f2831898753bcea7af51162))
-
-### Other Changes
+### 📦 Other Changes
 
 - 🧩 Initial commit ([2671236](https://github.com/aminelch/aminelch.github.io/commit/26712363f5dc990c5262635d94e803422ddaf084))
 - 🧩 Add gitlab CI support ([25d3839](https://github.com/aminelch/aminelch.github.io/commit/25d3839fa56d4a9a10094d81c4342690392a28ce))
@@ -160,7 +142,26 @@ All notable changes to this project will be documented in this file.
 - Update actions/checkout action to v7 ([d37edfd](https://github.com/aminelch/aminelch.github.io/commit/d37edfdcece9bfa8d140e399ff76a5f4b56ea997))
 - 🔥 Remove unused generated avatar images ([893c701](https://github.com/aminelch/aminelch.github.io/commit/893c7014a5ac0c9a31213a31aa5749244cd6f7f0))
 
-### Styling
+### 🔧 Maintenance
 
-- 🎨 Fix Markdown formatting across content ([34e1577](https://github.com/aminelch/aminelch.github.io/commit/34e15773e00da10ead9507e1c381eee5e6ef0de6))
+- 🔧 Fix deprecation in the author key in site configuration ([2676f6c](https://github.com/aminelch/aminelch.github.io/commit/2676f6ce7b1573118cc0e45737f50baedff63da6))
+- 🔧 Configure theme ([0dd3616](https://github.com/aminelch/aminelch.github.io/commit/0dd36163f290f58794462f9bff9a48d15e51b528))
+- 🔧 Moove bien-configurer-son-ssh post ([48e6f10](https://github.com/aminelch/aminelch.github.io/commit/48e6f104fd305041bc5048fc3e932fd157325500))
+- 🔧 Adjust theme parameters ([326363a](https://github.com/aminelch/aminelch.github.io/commit/326363ae82fcdad44adf4fcbd5d9fe7d5e2b394a))
+- 🔧 Fix icon not found ([972cec8](https://github.com/aminelch/aminelch.github.io/commit/972cec87e96e98056a9f762db2d7e09887ce91db))
+- 🔧 Fix deprecation in GitLab artifact actions ([9e28e25](https://github.com/aminelch/aminelch.github.io/commit/9e28e2562b7a7754c0f4d77c69ba24faa6a5de23))
+- 🔧 Fix deprecation in GitLab artifact actions - step2 ([3cdca89](https://github.com/aminelch/aminelch.github.io/commit/3cdca89b0a3de377c9e3ca65adc1f4c1263fd16b))
+- 🔧 Fix deprecation in GitLab artifact actions - step3 ([12a3c6c](https://github.com/aminelch/aminelch.github.io/commit/12a3c6cc23fce00c7fae7cf1480b1be895ee25f8))
+- 🔧 optimize post slugs for SEO and update links ([a219f51](https://github.com/aminelch/aminelch.github.io/commit/a219f51ebd67ed79877dcb86b3444ae6bb9c4ad2))
+- 🔧 optimize post slugs for SEO and update links ([04aac45](https://github.com/aminelch/aminelch.github.io/commit/04aac45a94b5adc599363f0f38c49a8a806eb0b2))
+- 🔧 optimize post slugs for SEO and update links ([35c48fd](https://github.com/aminelch/aminelch.github.io/commit/35c48fdf85883a95776c1556f1ca75820788dccb))
+- 🔧 optimize post slugs for SEO and update links ([34b3b81](https://github.com/aminelch/aminelch.github.io/commit/34b3b818bb95cd45c5ec201d17ea18baf930cf8a))
+- 🔧 Update Congo theme and migrate to Git submodule ([ba0b61b](https://github.com/aminelch/aminelch.github.io/commit/ba0b61b1b0dacb32a85f4dd97969bb1913d875f2))
+- 🔧 Update Hugo version in GitHub Actions workflow ([a21100d](https://github.com/aminelch/aminelch.github.io/commit/a21100de6d6b5b7b92e67e0497b3f0f10a0a1559))
+- 🔧 Update avatar and fix site config ([9a4b4c6](https://github.com/aminelch/aminelch.github.io/commit/9a4b4c615af603fc8691b043c94020640d34a296))
+- 🔧 Update avatar and fix site config ([0240207](https://github.com/aminelch/aminelch.github.io/commit/02402076e175c6f0398ecfb0f5cceaf1f519c926))
+- 🔧 Update blog color scheme ([93d1e24](https://github.com/aminelch/aminelch.github.io/commit/93d1e24dd5a2286540996f9e9ba5d9a35de17389))
+- Update module github.com/gohugoio/hugo to v0.173.2 ([d6afade](https://github.com/aminelch/aminelch.github.io/commit/d6afade4ad61b95eb70da451c21eca41db7ddbff))
+- chore(makefile): update HOOK_SOURCE path to ./scripts/post-commit ([1cc2dd1](https://github.com/aminelch/aminelch.github.io/commit/1cc2dd1ad99b13369a993603c8eeed710f670823))
+- 🔧 Organize Makefile by category, add colors and lint targets ([f8c4dc7](https://github.com/aminelch/aminelch.github.io/commit/f8c4dc73bc0cd65e8f2831898753bcea7af51162))
 
