@@ -10,24 +10,29 @@ description: >
   StarterKit est un script Bash, conçu pour automatiser la mise en place d’une workstation vide en quelques minutes
 ---
 
+## Cadre Technique
 
-**StarterKit** est un script [Bash](https://en.wikipedia.org/wiki/Bash_(Unix_shell)) que j'ai développé au début de
-ma carrière en tant que développeur backend. Il est conçu pour automatiser la mise en place d’une workstation vide en
-quelques minutes.
-Il suit les standards [POSIX](https://www.techtarget.com/whatis/definition/POSIX-Portable-Operating-System-Interface) et exécute plusieurs tâches essentielles pour assurer un environnement prêt à l’emploi.
+| Catégorie | Technologies utilisées |
+| :--- | :--- |
+| **Langage / Script** | [Bash](https://en.wikipedia.org/wiki/Bash_(Unix_shell)) (standard POSIX) |
+| **Shell & Plugins** | [Zsh](https://www.zsh.org/), [Oh My Zsh](https://ohmyz.sh/) |
+| **Outils provisionnés** | Docker, Git, SSH |
+| **Sécurité locale** | Certificats SSL/TLS (Firefox & Chrome), permissions SSH |
 
-**Fonctionnalités principales** :
+## Contexte du Projet
 
-- Installation d’outils clés : Docker, Git et d’autres logiciels nécessaires.
-- Configuration des clés SSH : Génération et ajout automatique et fixation des permissions.
-- Installation et configuration de [Zsh](https://www.zsh.org/) :
-  - Installation de Zsh et [Oh My Zsh](https://ohmyz.sh/).
-  - Application d’un thème personnalisé développé en interne.
-  - Configuration des plugins : zsh-autosuggestions, z,zsh-syntax-highlighting et git.
-- Templates prêts à l’emploi :
-  - Personnalisation avec le nom et l’email de l’employé
-  - `.gitignore` adapté aux projets courants.
-  - `.gitconfig` préconfiguré avec des alias, des options optimisées pour le pull, ainsi qu'une politique de rebase
-    par défaut et des options de fusion adaptées.
-- Gestion des permissions : Ajustement des droits sur certains fichiers et dossiers.
-- Support SSL/TLS local : Installation d’un certificat d’autorité pour Firefox et Chrome.
+**StarterKit** est un script Bash développé au début de ma carrière de développeur backend pour automatiser l'initialisation complète d'un poste de travail Linux vierge en quelques minutes.
+
+## Problématique
+
+Configurer manuellement chaque nouvelle machine (paquets, clés SSH, configuration Git, shell Zsh, certificats locaux) est chronophage, répétitif et source d'oublis ou d'incohérences entre postes.
+
+## Solution Apportée
+
+Un script unique conforme aux standards [POSIX](https://www.techtarget.com/whatis/definition/POSIX-Portable-Operating-System-Interface) qui automatise de bout en bout la préparation du poste :
+
+- **Outils clés :** installation de Docker, Git et des paquets essentiels.
+- **Clés SSH :** génération automatique, configuration et fixation des permissions.
+- **Shell Zsh :** installation de Zsh et [Oh My Zsh](https://ohmyz.sh/) avec thème personnalisé et plugins (`zsh-autosuggestions`, `z`, `zsh-syntax-highlighting`, `git`).
+- **Templates Git :** `.gitignore` et `.gitconfig` préconfigurés (alias, stratégie `rebase` par défaut, identité utilisateur).
+- **Sécurité & droits :** ajustement des permissions et installation du certificat d'autorité local pour Firefox et Chrome.
