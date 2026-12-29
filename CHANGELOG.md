@@ -7,6 +7,12 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/),
 
 ### ✨ Features
 
+- ✨ Publish post: Soutenir l'Open Source autrement ([5c87d29](https://github.com/aminelch/aminelch.github.io/commit/5c87d29c0a4a18fc8cf2b75cb1efa6d47e8f7798))
+
+## [1.4.0] - 2026-12-29
+
+### ✨ Features
+
 - ✨ Add custom fonts, update navigation, footer, and standardize project pages ([3f98df0](https://github.com/aminelch/aminelch.github.io/commit/3f98df09a0babf1f43f983cf53e1d09a43a2f282))
 
 ## [1.3.1] - 2026-12-29
