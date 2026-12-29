@@ -3,6 +3,12 @@
 All notable changes to this project will be documented in this file. Things that need particular attention when upgrading from a prior version are marked ⚠️.
 
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/), and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
+## [Unreleased]
+
+### ✨ Features
+
+- ✨ Add medium-zoom for article images in footer ([1e5387b](https://github.com/aminelch/aminelch.github.io/commit/1e5387b835f37ab55df13a020cc745914d3fb0d8))
+
 ## [1.2.0] - 2026-12-28
 
 ### ✨ Features
