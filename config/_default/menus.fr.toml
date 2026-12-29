@@ -21,9 +21,19 @@
   weight = 20
 
 [[main]]
+  name = "Field Notes"
+  url = "https://fieldnotes.aminelch.ovh"
+  weight = 30
+
+[[main]]
   name = "Carnet de Bord"
   pageRef = "journal"
-  weight = 30
+  weight = 40
+
+[[main]]
+  name = "À propos"
+  pageRef = "pages/whoami"
+  weight = 50
 
 [[main]]
   identifier = "appearance"
