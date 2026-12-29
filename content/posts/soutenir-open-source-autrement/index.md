@@ -1,5 +1,5 @@
 ---
-title: "Soutenir l'Open Source autrement"
+title: "Soutenir l'OSS autrement"
 slug: "soutenir-open-source-autrement"
 date: 2026-12-28T19:01:28+01:00
 draft: false
