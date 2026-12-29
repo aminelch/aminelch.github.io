@@ -5,13 +5,19 @@ All notable changes to this project will be documented in this file. Things that
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/), and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 ## [Unreleased]
 
-### ✨ Features
+### 👷 CI/CD
 
-- ✨ Add medium-zoom for article images in footer ([1e5387b](https://github.com/aminelch/aminelch.github.io/commit/1e5387b835f37ab55df13a020cc745914d3fb0d8))
+- 👷 Add workflow_dispatch trigger to release workflow ([90675b7](https://github.com/aminelch/aminelch.github.io/commit/90675b7d63a5556e3fb63f5a2d9909dc2d0e8f24))
 
 ### 📦 Other Changes
 
 - ♻ Migrate technical posts to fieldnotes ([25d8235](https://github.com/aminelch/aminelch.github.io/commit/25d8235870979b42e43b69be47740ebddd95260b))
+
+## [1.3.0] - 2026-12-29
+
+### ✨ Features
+
+- ✨ Add medium-zoom for article images in footer ([1e5387b](https://github.com/aminelch/aminelch.github.io/commit/1e5387b835f37ab55df13a020cc745914d3fb0d8))
 
 ## [1.2.0] - 2026-12-28
 
