@@ -9,6 +9,10 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/),
 
 - ✨ Publish post: Soutenir l'Open Source autrement ([5c87d29](https://github.com/aminelch/aminelch.github.io/commit/5c87d29c0a4a18fc8cf2b75cb1efa6d47e8f7798))
 
+### 🔧 Maintenance
+
+- 🔧 Remove Twitter link and update footer ([8a2f02d](https://github.com/aminelch/aminelch.github.io/commit/8a2f02d107aa525fed7e034acba660ee396956a5))
+
 ## [1.4.0] - 2026-12-29
 
 ### ✨ Features
