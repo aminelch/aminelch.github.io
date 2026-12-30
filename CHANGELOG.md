@@ -7,6 +7,12 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/),
 
 ### ✨ Features
 
+- ✨ Add Hello World post ([b62a835](https://github.com/aminelch/aminelch.github.io/commit/b62a835a2a5f1e3a5226050a0c48d0fd0a8138a2))
+
+## [1.4.1] - 2026-12-29
+
+### ✨ Features
+
 - ✨ Publish post: Soutenir l'Open Source autrement ([5c87d29](https://github.com/aminelch/aminelch.github.io/commit/5c87d29c0a4a18fc8cf2b75cb1efa6d47e8f7798))
 
 ### 📝 Documentation
