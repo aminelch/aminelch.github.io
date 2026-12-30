@@ -9,6 +9,10 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/),
 
 - ✨ Add Hello World post ([b62a835](https://github.com/aminelch/aminelch.github.io/commit/b62a835a2a5f1e3a5226050a0c48d0fd0a8138a2))
 
+### 🔧 Maintenance
+
+- 🔧 Update site params configuration ([0317a45](https://github.com/aminelch/aminelch.github.io/commit/0317a451e0023462f2e82e8090ae0509532a9e7b))
+
 ## [1.4.1] - 2026-12-29
 
 ### ✨ Features
