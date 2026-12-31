@@ -91,10 +91,7 @@ Total Battle m'a offert une belle parenthèse, et j'ai fini par atteindre tous l
 
 Pas question pour autant de vendre mon compte : derrière ce profil, il y a du temps, de la patience et aussi de l'argent investi. Dans le respect des règles de Scorewarrior, il restera simplement là, comme un témoin et un souvenir de cette aventure.
 
-![Profil Total Battle — 1](/journal/tb/p1.jpg)
-![Profil Total Battle — 2](/journal/tb/p2.jpg)
-![Profil Total Battle — 3](/journal/tb/p3.jpg)
-![Profil Total Battle — 3](/journal/tb/p4.jpg)
+{{< gallery "/journal/tb/p1.jpg" "/journal/tb/p2.jpg" "/journal/tb/p3.jpg" "/journal/tb/p4.jpg" >}}
 
 ## **Ressources Utiles**
 
