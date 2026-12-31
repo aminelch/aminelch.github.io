@@ -8,6 +8,9 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/),
 ### ✨ Features
 
 - ✨ Add Hello World post ([b62a835](https://github.com/aminelch/aminelch.github.io/commit/b62a835a2a5f1e3a5226050a0c48d0fd0a8138a2))
+- ✨ Add make-thumb.sh script to generate post thumbnails ([0c521b5](https://github.com/aminelch/aminelch.github.io/commit/0c521b5916e1bda5e161fb0624098dcbe9aebdd7))
+- ✨ Add gallery carousel shortcode and update Total Battle journal ([4874039](https://github.com/aminelch/aminelch.github.io/commit/487403991f8dd2b52cda8da07cccf19cc88bff51))
+- ✨ Add 2026 year-end recap post ([546f484](https://github.com/aminelch/aminelch.github.io/commit/546f484b300e364523a71cbd971c9ff995c1c675))
 
 ### 📝 Documentation
 
@@ -17,6 +20,7 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/),
 ### 🔧 Maintenance
 
 - 🔧 Update site params configuration ([0317a45](https://github.com/aminelch/aminelch.github.io/commit/0317a451e0023462f2e82e8090ae0509532a9e7b))
+- 🔧 Update theme params configuration ([8eecbe6](https://github.com/aminelch/aminelch.github.io/commit/8eecbe628d99b4598ec468a98b76555b5f5eb4a9))
 
 ## [1.4.1] - 2026-12-29
 
