@@ -12,6 +12,7 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/),
 ### 📝 Documentation
 
 - 📝 Add Unsplash photo credit to Hello World post ([bcfe601](https://github.com/aminelch/aminelch.github.io/commit/bcfe601d99cdbf6dbd9b68dbf081f98b28f62acf))
+- 📝  Update Total Battle journal with end-of-adventure note ([3e18eae](https://github.com/aminelch/aminelch.github.io/commit/3e18eaee09ef34f61bde40905d07020da9fb00e8))
 
 ### 🔧 Maintenance
 
