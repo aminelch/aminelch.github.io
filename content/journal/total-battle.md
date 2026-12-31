@@ -27,7 +27,7 @@ Aujourd’hui, je fais partie d’un clan puissant dans un autre royaume, ce qui
 
 Aujourd’hui, **Alrick** est mon général incontournable. Véritable mur défensif, il protège ma cité contre toutes les attaques ennemies. Même avec les accélérateurs, une marche vers sa ville prend **7 minutes**, ce qui témoigne de sa robustesse et de son rôle central dans mes stratégies défensives.
 
-![](/journal/tb/alrick.png)
+![](/journal/tb/alrick.jpg)
 
 ## Stratégie et progression
 
@@ -35,14 +35,14 @@ Mon objectif à moyen terme est d’obtenir **Ayrine**, un héros purement offen
 travers les royaumes sans aucune limite de distance. Pour l’acquérir, il faut soit acheter un pack à **52,2$**,
 soit accumuler **1 million d’or** – ce qui est possible avec un farming efficace et des cadeaux réguliers du clan.
 
-![](/journal/tb/ayrine.png)
+![](/journal/tb/ayrine.jpg)
 
 > C’est un objectif ambitieux qui demande un travail constant et stratégique pour l’atteindre, surtout que j’ai déjà
 accumulé plus de **13millions** de score, ce qui me place sur une bonne trajectoire vers cette ambition.
 
 ### Haemon : l'amplificateur de clan
 
-Aujourd’hui à cette datte 29 06 2026 , **Haemon** est mon héros actif principal. Contrairement aux profils purement offensifs ou défensifs, il est le pilier de ma progression économique et militaire. Son aptitude unique permet de doubler l’efficacité de tous les bonus de mon clan actifs (vitesse de recherche, de construction, d’entraînement). C’est un atout indispensable pour accélérer mon développement.
+Aujourd’hui à cette datte 29/06/2026 , **Haemon** est mon héros actif principal. Contrairement aux profils purement offensifs ou défensifs, il est le pilier de ma progression économique et militaire. Son aptitude unique permet de doubler l’efficacité de tous les bonus de mon clan actifs (vitesse de recherche, de construction, d’entraînement). C’est un atout indispensable pour accélérer mon développement.
 
 ![](/journal/tb/haemon.jpg)
 
@@ -83,10 +83,20 @@ Voici un aperçu de mon évolution dans Total Battle au fil du temps :
 | 14-05-2026 | 421 697 415  | Niveau T8/ Déménagement vers k212|
 | 29-05-2026 | 470 320 118  | Déménagement vers k187|
 | 29-06-2026 | 576 402 810  | Monstres niveau IV|
+| 31-12-2026 | **956 785 580**  | Tous les niveaux sont atteinds|
+
+## Fin de l'aventure
+
+Total Battle m'a offert une belle parenthèse, et j'ai fini par atteindre tous les objectifs que je m'étais fixés. Aujourd'hui, de nouveaux projets et d'autres occupations prennent le dessus, et le temps manque pour tout mener de front. Je raccroche donc le clavier sur ce jeu, avec un excellent souvenir des moments passés dessus.
+
+Pas question pour autant de vendre mon compte : derrière ce profil, il y a du temps, de la patience et aussi de l'argent investi. Dans le respect des règles de Scorewarrior, il restera simplement là, comme un témoin et un souvenir de cette aventure.
+
+![Profil Total Battle — 1](/journal/tb/p1.jpg)
+![Profil Total Battle — 2](/journal/tb/p2.jpg)
+![Profil Total Battle — 3](/journal/tb/p3.jpg)
+![Profil Total Battle — 3](/journal/tb/p4.jpg)
 
 ## **Ressources Utiles**
-
-- [VLA, stratège confirmé sur Total Battle](https://www.youtube.com/@VLA-fr/playlists)
 
 - [Sous reddit de total battle](https://www.reddit.com/r/TotalBattle/)
 
